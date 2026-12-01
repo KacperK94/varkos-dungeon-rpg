@@ -58,7 +58,7 @@ Synteza Web Audio: melodia, szum otoczenia, efekty zbioru i craftingu. Osobne g�
 
 ## Zakres i weryfikacja
 
-To rozwinięcie samodzielnego Żaru Wyspy, nie migracja dawnego VARKOS-a. Bez multiplayera, walki, wolnego stawiania budynków i modelowania terenu. Zachowano istniejące instrukcje i szkic architektury w `docs/`.
+Projekt jest częścią wspólnego VARKOS. Główne menu prowadzi do dwóch zachowanych trybów: „Lochy Zgliszcz” (turowe RPG solo/multiplayer) oraz „Żar Wyspy” (eksploracja 3D i crafting). Tryby zachowują własne mechaniki i zapisy; opis integracji znajduje się w `docs/INTEGRATION.md`. Zachowano istniejące instrukcje i szkic architektury w `docs/`.
 
 Testy obejmują generator i preferencje, zapis nowy/stary, kolizje i drogę, oba tryby craftingu, ekwipunek, gesty, jakość i mikser. Testy modelu nie dowodzą płynności/odsłuchu ani pełnej grywalności na fizycznych Android/iOS; potrzebne są próby urządzeniowe. Weryfikacja UI podglądu jest opisana w PR.
 
